@@ -11,9 +11,36 @@
   <li><img class="icon" src="https://the-moodler.github.io/assets/v/latest/file-icons/p/pdf-24.png" alt="PDF" width="20" height="20"> <a href="docs/introduction-to-programming-2027-py.pdf?raw=1" download="introduction-to-programming-2027-py.pdf">Download this document as a PDF</a></li>
 </ul>
 
+## Course at a glance
+
+<div class="badges">
+  <a href="#course-description"><img class="badge" src="https://img.shields.io/badge/-Python%20course-555555?labelColor=0072B2&logo=python&logoColor=white" alt="Python course" height="20"></a>
+  <a href="#twelve-week-outline"><img class="badge" src="https://img.shields.io/badge/-12%20weeks%2C%2024%20guided%20hours-555555?labelColor=C25400&logo=googlecalendar&logoColor=white" alt="12 weeks, 24 guided hours" height="20"></a>
+  <a href="#what-students-will-achieve"><img class="badge" src="https://img.shields.io/badge/-What%20students%20will%20achieve-555555?labelColor=007A5E&logo=googleclassroom&logoColor=white" alt="What students will achieve" height="20"></a>
+  <span class="badge-break"></span>
+  <a href="#what-students-need"><img class="badge" src="https://img.shields.io/badge/-What%20students%20need-555555?labelColor=A8508A&logo=git&logoColor=white" alt="What students need" height="20"></a>
+  <a href="#logos-and-images"><img class="badge" src="https://img.shields.io/badge/-Logos%20and%20images-555555?labelColor=8A6D00&logo=inkscape&logoColor=white" alt="Logos and images" height="20"></a>
+</div>
+
+<a id="course-description"></a>
+
 ## Course description
 
 A practical first programming course for adult beginners. Learners build Python skills and leave with an online portfolio and their own website hosted on GitHub Pages, ready to share with employers or include on a CV. Git, GitHub and responsible AI use are taught throughout. No previous coding experience is required.
+
+<a id="what-students-will-achieve"></a>
+
+## What students will achieve
+
+- Create a GitHub account and use Git from the first class: clone, commit, push, branch and pull request.
+- Build Python skills using variables, types, calculations, decisions, loops, functions, lists, dictionaries and files.
+- Use Jupyter notebooks and Markdown to run code and document their work.
+- Find and fix errors with debugging and tests, and write tidy code that follows a style guide.
+- Use AI to assist with coding and to organise tasks.
+- Read data from an online service, build a useful automation script, and package and publish a small project to PyPI.
+- Publish an online portfolio website on GitHub Pages, ready to share with employers or add to a CV.
+
+<a id="what-students-need"></a>
 
 ## <img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/laptop-24.png" alt="" width="24" height="24"> What students need
 
@@ -45,7 +72,11 @@ Students are welcome to use laptops, but they are not essential.
 
 Tutor-led explanations, demonstrations, practical exercises and project guidance are included. Browser-based tools support the first classes. Learners publish an online portfolio website on GitHub Pages.
 
+<a id="twelve-week-outline"></a>
+
 ## <img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/calendar-24.png" alt="" width="24" height="24"> Twelve-week outline
+
+<a id="week-1"></a>
 
 ### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/first-steps-24.png" alt="" width="22" height="22"> Week 1: First steps
 
@@ -95,7 +126,7 @@ Continue the course project. Package the Python code for publishing: organise th
 
 Complete a Python project and present it through the online portfolio website. Publish the site and project documentation, and add the finished project to the portfolio and CV.
 
-<h2 class="new-page">Logos and images</h2>
+<h2 class="new-page" id="logos-and-images">Logos and images</h2>
 
 <img src="images/python-course-header.png" alt="Python: Introduction to Programming, banner" width="100%">
 
