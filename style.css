@@ -1,0 +1,177 @@
+/* Style for the course outline, written for printing and PDF export on A4. */
+
+@page {
+  size: A4;
+  margin: 18mm 16mm;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #222;
+  max-width: 180mm;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 28pt;
+  margin: 0 0 4pt;
+  color: #1f1f1f;
+}
+
+h2 {
+  font-size: 16pt;
+  margin: 18pt 0 2pt;
+  padding-bottom: 3pt;
+  border-bottom: 2px solid #3776ab;
+  color: #3776ab;
+  break-after: avoid;
+}
+
+h3 {
+  font-size: 12pt;
+  margin: 12pt 0 2pt;
+  color: #2a7f9e;
+  break-after: avoid;
+}
+
+p {
+  margin: 4pt 0 8pt;
+  text-align: justify;
+  hyphens: auto;
+}
+
+ul {
+  break-inside: avoid;
+  margin: 4pt 0 8pt;
+  padding-left: 18pt;
+}
+
+li {
+  margin: 2pt 0;
+}
+
+a {
+  color: #1a5fa0;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+img {
+  display: block;
+  margin: 10pt auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 14pt;
+}
+
+h2 + p,
+h3 + p {
+  break-before: avoid;
+}
+
+img,
+li,
+h3 + p {
+  break-inside: avoid;
+}
+
+/* Links with icons */
+ul.links {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.links li {
+  margin: 4pt 0;
+}
+
+img.icon {
+  display: inline;
+  margin: 0 4px 0 0;
+  vertical-align: -4px;
+  border-radius: 0;
+}
+
+img.new-tab {
+  display: inline;
+  width: 12px;
+  height: 12px;
+  margin: 0 0 0 7px;
+  vertical-align: -1px;
+  border-radius: 0;
+}
+
+/* Dark mode on screen: lighter blues so the headings stay readable. */
+@media screen and (prefers-color-scheme: dark) {
+  body {
+    background: #1e1e1e;
+    color: #e4e4e4;
+  }
+
+  h1 {
+    color: #f2f2f2;
+  }
+
+  h2 {
+    color: #7db4ee;
+    border-bottom-color: #7db4ee;
+  }
+
+  h3 {
+    color: #6cc3d9;
+  }
+
+  a {
+    color: #8cbcf0;
+  }
+}
+
+h1 img {
+  margin: 0 auto 6pt;
+}
+
+img[align="right"] {
+  float: right;
+  margin: 4pt 0 8pt 14pt;
+}
+
+.new-page {
+  break-before: page;
+}
+
+.gallery {
+  text-align: center;
+}
+
+.gallery img {
+  display: inline-block;
+  margin: 4pt;
+  vertical-align: middle;
+}
+
+.left,
+ul.indent li {
+  text-align: left;
+}
+
+ul.indent {
+  padding-left: 18pt;
+}
+
+/* Keep a heading with the list that follows it, and keep each list on one page. */
+h2,
+h3 {
+  break-after: avoid;
+}
+
+h3 + ul,
+h2 + ul {
+  break-before: avoid;
+}
+
+/* GitHub Pages adds its own site-title heading above the page; hide it. */
+.markdown-body > h1:first-child {
+  display: none;
+}
