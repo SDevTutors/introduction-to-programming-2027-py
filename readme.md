@@ -6,7 +6,7 @@
 <ul class="links">
   <li><a href="https://sdevtutors.github.io/mark-crowe/" target="_blank" rel="noopener"><img class="icon" src="images/icons/mc-24.png" alt="Mark Crowe" width="20" height="20"></a> Tutor: <strong>Mark Crowe</strong></li>
   <li><img class="icon" src="images/icons/crescent-24.png" alt="Crescent College" width="20" height="20"> <strong>Crescent College Comprehensive</strong>: proposed Spring 2027 course</li>
-  <li><img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.png" alt="" width="20" height="20"> 12 weeks, one two-hour evening class per week, 24 guided hours</li>
+  <li><img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.png" alt="" width="20" height="20"> 10 weeks, one two-hour evening class per week, 20 guided hours</li>
   <li><img class="icon" src="https://the-moodler.github.io/assets/v/latest/link-icons/globe-24.png" alt="Web page" width="20" height="20">  <a href="https://github.com/sdevtutors/introduction-to-programming-2027-py" target="_blank" rel="noopener">https://github.com/sdevtutors/introduction-to-programming-2027-py<img class="new-tab" src="https://the-moodler.github.io/assets/v/latest/link-icons/new-tab-16.png" alt="Opens in a new tab" title="Opens in a new tab" width="12" height="12"></a></li>
   <li><img class="icon" src="https://the-moodler.github.io/assets/v/latest/file-icons/p/pdf-24.png" alt="PDF" width="20" height="20"> <a href="docs/introduction-to-programming-2027-py.pdf?raw=1" download="introduction-to-programming-2027-py.pdf">Download this document as a PDF</a></li>
 </ul>
@@ -15,7 +15,7 @@
 
 <div class="badges">
   <a href="#course-description"><img class="badge" src="https://img.shields.io/badge/-Python%20course-555555?labelColor=0072B2&logo=python&logoColor=white" alt="Python course" height="20"></a>
-  <a href="#twelve-week-outline"><img class="badge" src="https://img.shields.io/badge/-12%20weeks%2C%2024%20guided%20hours-555555?labelColor=C25400&logo=googlecalendar&logoColor=white" alt="12 weeks, 24 guided hours" height="20"></a>
+  <a href="#ten-week-outline"><img class="badge" src="https://img.shields.io/badge/-10%20weeks%2C%2020%20guided%20hours-555555?labelColor=C25400&logo=googlecalendar&logoColor=white" alt="10 weeks, 20 guided hours" height="20"></a>
   <a href="#what-students-will-achieve"><img class="badge" src="https://img.shields.io/badge/-What%20students%20will%20achieve-555555?labelColor=007A5E&logo=googleclassroom&logoColor=white" alt="What students will achieve" height="20"></a>
   <span class="badge-break"></span>
   <a href="#what-students-need"><img class="badge" src="https://img.shields.io/badge/-What%20students%20need-555555?labelColor=A8508A&logo=git&logoColor=white" alt="What students need" height="20"></a>
@@ -70,59 +70,58 @@ Students are welcome to use laptops, but they are not essential.
 
 ## What is provided
 
-Tutor-led explanations, demonstrations, practical exercises and project guidance are included. Browser-based tools support the first classes. Learners publish an online portfolio website on GitHub Pages.
+Tutor-led explanations, demonstrations, practical exercises and project guidance are included. Browser-based tools support the first classes. Learners publish an online portfolio website on GitHub Pages. Preparation instructions are sent before the first class, and extra reading and examples cover topics that class does not go into in depth.
 
-<a id="twelve-week-outline"></a>
+<a id="ten-week-outline"></a>
 
-## <img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/calendar-24.png" alt="" width="24" height="24"> Twelve-week outline
+## <img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/calendar-24.png" alt="" width="24" height="24"> Ten-week outline
 
-<a id="week-1"></a>
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/ui-icons/requirements-24.png" alt="" width="22" height="22"> Week 0: Before the first class
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/first-steps-24.png" alt="" width="22" height="22"> Week 1: First steps
+Preparation sent out in advance, so class time goes on coding. Learners:
 
-Write a first Python program. Create a GitHub account and repository, clone it to the computer, then make the first commit and push. Introduce organising your time and managing your workload with Getting Things Done (GTD), using an AI assistant.
+- Have an email address, from any provider (a list of free providers is supplied), and, where possible, a mobile phone with an authenticator app.
+- Choose a GitHub username and join GitHub, knowing the name will appear on a CV and portfolio. Examples of names to avoid are given.
+- Download and install the programs listed above, using the step-by-step instructions supplied. The instructions cover Windows; support for Mac is limited.
+- Check the computer for common problems: running out of disk space, clutter and viruses.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/notebooks-24.png" alt="" width="22" height="22"> Week 2: Python and notebooks
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/first-steps-24.png" alt="" width="22" height="22"> Week 1: First steps and Python
 
-Learn to run Python scripts and use input, output and Jupyter notebooks. Introduce local setup while keeping a browser-based option. Introduce style guides for coding. In a Jupyter notebook, install an example package as a first introduction to package management and requirements.
+Write a first Python program. Create a template project and learn how to structure a project, with a development journal and a task list. Make the first git commit and push. Learn to run scripts and use input, output and Jupyter notebooks, with a browser-based option alongside local setup. Introduce organising your time and managing your workload with Getting Things Done (GTD), using an AI assistant. Introduce style guides for coding. In a Jupyter notebook, install an example package as a first introduction to package management and requirements.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/calculations-24.png" alt="" width="22" height="22"> Week 3: Values and calculations
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/calculations-24.png" alt="" width="22" height="22"> Week 2: Values, calculations and decisions
 
-Work with numbers, text, variables and conversions. Build a simple calculator. Introduce debugging. Learn Markdown and use it to publish a webpage on GitHub.
+Work with numbers, text, variables and conversions. Use comparisons, Boolean logic and if/else statements to make decisions. Build a simple calculator that checks input and chooses operations. Introduce debugging. Learn Markdown and use it to publish a webpage on GitHub.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/decisions-24.png" alt="" width="22" height="22"> Week 4: Decisions
-
-Use comparisons, Boolean logic and if/else statements to make decisions. Extend the calculator to check input and choose operations.
-
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/loops-24.png" alt="" width="22" height="22"> Week 5: Loops
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/loops-24.png" alt="" width="22" height="22"> Week 3: Loops
 
 Use for and while loops to repeat tasks and process sequences. Spot common mistakes. Introduce the online portfolio and CV: learners are given CV samples and use Markdown to describe what they have learned so far.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/functions-24.png" alt="" width="22" height="22"> Week 6: Functions and scope
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/functions-24.png" alt="" width="22" height="22"> Week 4: Functions and scope
 
 Organise code into functions with parameters and return values. Explore scope and a simple example of passing a dependency into a function. Start learning how to use AI to assist with coding.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/collections-24.png" alt="" width="22" height="22"> Week 7: Collections and files
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/collections-24.png" alt="" width="22" height="22"> Week 5: Collections and files
 
 Store and retrieve information with lists and dictionaries. Read and write files to keep useful data between runs. Introduce the course project, to be built over the remaining weeks.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/documentation-24.png" alt="" width="22" height="22"> Week 8: GitHub and documentation
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/documentation-24.png" alt="" width="22" height="22"> Week 6: GitHub and documentation
 
 Keep committing and pushing as in earlier weeks, and explore branching and pull requests. Use Markdown to create a portfolio website hosted on GitHub Pages.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/api-24.png" alt="" width="22" height="22"> Week 9: APIs and automation
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/api-24.png" alt="" width="22" height="22"> Week 7: APIs and automation
 
 Read JSON data from an online service and build a useful automation script. Learn how to keep credentials out of published code.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/testing-24.png" alt="" width="22" height="22"> Week 10: Testing and debugging
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/testing-24.png" alt="" width="22" height="22"> Week 8: Testing and debugging
 
 Practise debugging, handle errors and test code. Code review and refactoring.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/packaging-24.png" alt="" width="22" height="22"> Week 11: Project work and packaging
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/packaging-24.png" alt="" width="22" height="22"> Week 9: Project work and packaging
 
 Continue the course project. Package the Python code for publishing: organise the project files, add the packaging details and build the package. Then publish it to PyPI.
 
-### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/showcase-24.png" alt="" width="22" height="22"> Week 12: Finish and showcase
+### <img class="icon" src="https://the-moodler.github.io/assets/v/latest/topic-icons/showcase-24.png" alt="" width="22" height="22"> Week 10: Finish and showcase
 
 Complete a Python project and present it through the online portfolio website. Publish the site and project documentation, and add the finished project to the portfolio and CV.
 
